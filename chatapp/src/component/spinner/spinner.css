@@ -1,0 +1,53 @@
+.spinner_contain {
+  position: relative;
+  height: 50px;
+  width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow:
+    -1px -1px 5px inset rgba(255, 255, 255, 0.5),
+    1px 1px 5px inset rgba(255, 255, 255, 0.5);
+}
+
+.spinner_element {
+  height: 60%;
+  width: 60%;
+  border-radius: 50%;
+  box-shadow:
+    -1px -1px 5px rgba(255, 255, 255, 0.5),
+    1px 1px 5px rgba(255, 255, 255, 0.5);
+}
+
+.ball_container {
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  position: absolute;
+  top: 0;
+  width: 60%;
+  height: 60%;
+  border-radius: 50%;
+  animation: spinner 1s infinite linear;
+}
+
+.ball {
+  background: #777eee;
+  height: 40%;
+  width: 40%;
+
+  border-radius: 50%;
+  box-shadow: 1px 1px 6px inset rgba(0, 0, 0, 1);
+}
+
+@keyframes spinner {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
